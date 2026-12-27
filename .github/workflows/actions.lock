@@ -4,28 +4,28 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/test.yml':
-        - 'actions/checkout@v5.0.0'
-        - 'actions/setup-go@v5.5.0'
-        - 'aquaproj/aqua-installer@v4.0.2'
-        - 'tj-actions/changed-files@v46.0.5'
+        - 'actions/checkout@v7.0.1'
+        - 'actions/setup-go@v7.1.0'
+        - 'aquaproj/aqua-installer@v4.2.1'
+        - 'tj-actions/changed-files@v47.0.6'
 dependencies:
-    'actions/checkout@v5.0.0':
-        ref: 'v5.0.0'
-        commit: 'sha1-08c6903cd8c0fde910a37f88322edcfb5dd907a8'
+    'actions/checkout@v7.0.1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/setup-go@v5.5.0':
-        ref: 'v5.5.0'
-        commit: 'sha1-d35c59abb061a4a6fb18e82ac0862c26744d6ab5'
+    'actions/setup-go@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'aquaproj/aqua-installer@v4.0.2':
-        ref: 'v4.0.2'
-        commit: 'sha1-d1fe50798dbadd4eb5b98957290ca175f6b4870f'
+    'aquaproj/aqua-installer@v4.2.1':
+        ref: 'v4.2.1'
+        commit: 'sha1-966f80266c2191b1b85ff936343ebb7b6d5b9ac1'
         owner_id: 95116411
         repo_id: 400140776
-    'tj-actions/changed-files@v46.0.5':
-        ref: 'v46.0.5'
-        commit: 'sha1-ed68ef82c095e0d48ec87eccea555d944a631a4c'
+    'tj-actions/changed-files@v47.0.6':
+        ref: 'v47.0.6'
+        commit: 'sha1-9426d40962ed5378910ee2e21d5f8c6fcbf2dd96'
         owner_id: 67116787
         repo_id: 344672439
